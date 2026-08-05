@@ -1,1 +1,15 @@
-
+{
+  "title": "Test",
+  "description": "This is a test",
+  "artist": "Me :)",
+  "author": "Me :)",
+  "cover": "https://imgur.com/a/xfS7nWu",
+  "chapters": {
+    "1": {
+      "title": "Test 1",
+      "volume": "1",
+      "groups": {},
+      "last_updated": "1785988800"
+    }
+  }
+}
